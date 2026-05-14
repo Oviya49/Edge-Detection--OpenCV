@@ -1,11 +1,13 @@
-# EXP- 06    Edge-Detection--OpenCV
+# EXP-06  Edge-detection-opencv
 
 ## Aim
 
 To perform edge detection using Sobel, Roberts, Prewitt, Laplacian, and Canny edge detectors.
 
+---
+
 ## Software Required
-```
+
 - Anaconda – Python 3.7  
 - Jupyter Notebook / VS Code  
 - OpenCV (cv2)  
