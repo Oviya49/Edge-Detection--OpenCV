@@ -1,4 +1,4 @@
-# EXP- 09    Edge-Detection--OpenCV
+# EXP- 06    Edge-Detection--OpenCV
 
 ## Aim
 
