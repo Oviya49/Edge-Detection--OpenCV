@@ -2,7 +2,7 @@
 
 ## Aim
 
-To perform edge detection using Sobel, Roberts, Prewitt, Laplacian, and Canny edge detectors.
+To perform edge detection using Sobel, Laplacian, and Canny edge detectors.
 
 ---
 
@@ -140,13 +140,6 @@ plt.show()
 
 ###  Sobel Edge Detector
 <img width="838" height="691" alt="image" src="https://github.com/user-attachments/assets/a26ef730-45b9-4115-a059-fc24ceac0fd7" />
-
-###  Prewitt Edge Detector
-<img width="845" height="684" alt="image" src="https://github.com/user-attachments/assets/001cc94d-b419-4364-8b68-f76869e79537" />
-
-
-###  Roberts Edge Detector
-<img width="876" height="717" alt="image" src="https://github.com/user-attachments/assets/527d4ac4-7ead-4017-8c7b-3a39bdb58bff" />
 
 ###  Laplacian Edge Detector
 <img width="593" height="480" alt="image" src="https://github.com/user-attachments/assets/4f1c302f-47ff-48c2-893f-65129ecee6bd" />
